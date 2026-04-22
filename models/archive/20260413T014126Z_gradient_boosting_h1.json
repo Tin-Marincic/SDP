@@ -1,0 +1,83 @@
+{
+  "saved_at_utc": "2026-04-13T01:41:26.671005+00:00",
+  "model_name": "Gradient Boosting",
+  "model_slug": "gradient_boosting",
+  "horizon_hours": 1,
+  "archive_model_path": "D:\\tinma\\Downloads\\SDP\\SDP\\models\\archive\\20260413T014126Z_gradient_boosting_h1.pkl",
+  "archive_metadata_path": "D:\\tinma\\Downloads\\SDP\\SDP\\models\\archive\\20260413T014126Z_gradient_boosting_h1.json",
+  "active_model_path": "D:\\tinma\\Downloads\\SDP\\SDP\\models\\current_model_h1.pkl",
+  "active_metadata_path": "D:\\tinma\\Downloads\\SDP\\SDP\\models\\model_metadata_h1.json",
+  "metrics": {
+    "mae": 8.671764190753873,
+    "rmse": 14.760189775442884,
+    "r2": 0.8659075567651003
+  },
+  "dataset_rows": 24282,
+  "train_rows": 19405,
+  "test_rows": 4852,
+  "feature_count": 22,
+  "feature_columns": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "surface_pressure",
+    "cloud_cover",
+    "wind_speed_10m",
+    "wind_direction_10m",
+    "precipitation",
+    "hour",
+    "day_of_week",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "pm25_lag1",
+    "pm25_lag3",
+    "pm25_lag6",
+    "pm25_lag12",
+    "pm25_lag24",
+    "pm25_roll3",
+    "pm25_roll6",
+    "pm25_roll24"
+  ],
+  "target": "target_pm25_t_plus_1h",
+  "task": "1-hour PM2.5 prediction",
+  "candidate_models": [
+    {
+      "model_name": "Linear Regression",
+      "mae": 9.021052646610636,
+      "rmse": 14.920673728582466,
+      "r2": 0.8629757957433295
+    },
+    {
+      "model_name": "Ridge Regression",
+      "mae": 9.02102501497214,
+      "rmse": 14.920662694820642,
+      "r2": 0.8629759984006494
+    },
+    {
+      "model_name": "Random Forest",
+      "mae": 8.89111635541622,
+      "rmse": 15.233268373152898,
+      "r2": 0.8571742188705973
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "mae": 8.671764190753873,
+      "rmse": 14.760189775442884,
+      "r2": 0.8659075567651003
+    },
+    {
+      "model_name": "Extra Trees",
+      "mae": 8.803539144869422,
+      "rmse": 15.084972608107455,
+      "r2": 0.8599414992931748
+    },
+    {
+      "model_name": "XGBoost",
+      "mae": 9.103053461787923,
+      "rmse": 15.839258082291412,
+      "r2": 0.8455847845995288
+    }
+  ]
+}

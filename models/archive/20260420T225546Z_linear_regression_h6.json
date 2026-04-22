@@ -1,0 +1,83 @@
+{
+  "saved_at_utc": "2026-04-20T22:55:46.842106+00:00",
+  "model_name": "Linear Regression",
+  "model_slug": "linear_regression",
+  "horizon_hours": 6,
+  "archive_model_path": "models/archive/20260420T225546Z_linear_regression_h6.pkl",
+  "archive_metadata_path": "models/archive/20260420T225546Z_linear_regression_h6.json",
+  "active_model_path": "models/current_model_h6.pkl",
+  "active_metadata_path": "models/model_metadata_h6.json",
+  "metrics": {
+    "mae": 15.491012285312907,
+    "rmse": 24.652374149194518,
+    "r2": 0.636801277592207
+  },
+  "dataset_rows": 24416,
+  "train_rows": 15830,
+  "test_rows": 3958,
+  "feature_count": 22,
+  "feature_columns": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "surface_pressure",
+    "cloud_cover",
+    "wind_speed_10m",
+    "wind_direction_10m",
+    "precipitation",
+    "hour",
+    "day_of_week",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "pm25_lag1",
+    "pm25_lag3",
+    "pm25_lag6",
+    "pm25_lag12",
+    "pm25_lag24",
+    "pm25_roll3",
+    "pm25_roll6",
+    "pm25_roll24"
+  ],
+  "target": "target_pm25_t_plus_6h",
+  "task": "6-hour PM2.5 prediction",
+  "candidate_models": [
+    {
+      "model_name": "Linear Regression",
+      "mae": 15.491012285312907,
+      "rmse": 24.652374149194518,
+      "r2": 0.636801277592207
+    },
+    {
+      "model_name": "Ridge Regression",
+      "mae": 15.490993235138735,
+      "rmse": 24.65241890145693,
+      "r2": 0.6367999589379316
+    },
+    {
+      "model_name": "Random Forest",
+      "mae": 15.81694371109069,
+      "rmse": 27.547016931411708,
+      "r2": 0.54650138684799
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "mae": 15.26125708840019,
+      "rmse": 26.590932230234927,
+      "r2": 0.5774345961527769
+    },
+    {
+      "model_name": "Extra Trees",
+      "mae": 15.697352744736188,
+      "rmse": 26.66802676076883,
+      "r2": 0.5749807741693767
+    },
+    {
+      "model_name": "XGBoost",
+      "mae": 15.475074650965416,
+      "rmse": 27.65728544204604,
+      "r2": 0.5428634827497116
+    }
+  ]
+}

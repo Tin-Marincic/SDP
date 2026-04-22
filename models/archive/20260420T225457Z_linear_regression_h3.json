@@ -1,0 +1,83 @@
+{
+  "saved_at_utc": "2026-04-20T22:54:57.223579+00:00",
+  "model_name": "Linear Regression",
+  "model_slug": "linear_regression",
+  "horizon_hours": 3,
+  "archive_model_path": "models/archive/20260420T225457Z_linear_regression_h3.pkl",
+  "archive_metadata_path": "models/archive/20260420T225457Z_linear_regression_h3.json",
+  "active_model_path": "models/current_model_h3.pkl",
+  "active_metadata_path": "models/model_metadata_h3.json",
+  "metrics": {
+    "mae": 12.592515696522598,
+    "rmse": 20.126309788513723,
+    "r2": 0.7551931815044726
+  },
+  "dataset_rows": 24416,
+  "train_rows": 15878,
+  "test_rows": 3970,
+  "feature_count": 22,
+  "feature_columns": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "surface_pressure",
+    "cloud_cover",
+    "wind_speed_10m",
+    "wind_direction_10m",
+    "precipitation",
+    "hour",
+    "day_of_week",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "pm25_lag1",
+    "pm25_lag3",
+    "pm25_lag6",
+    "pm25_lag12",
+    "pm25_lag24",
+    "pm25_roll3",
+    "pm25_roll6",
+    "pm25_roll24"
+  ],
+  "target": "target_pm25_t_plus_3h",
+  "task": "3-hour PM2.5 prediction",
+  "candidate_models": [
+    {
+      "model_name": "Linear Regression",
+      "mae": 12.592515696522598,
+      "rmse": 20.126309788513723,
+      "r2": 0.7551931815044726
+    },
+    {
+      "model_name": "Ridge Regression",
+      "mae": 12.592499934745154,
+      "rmse": 20.126346647185315,
+      "r2": 0.7551922848411018
+    },
+    {
+      "model_name": "Random Forest",
+      "mae": 12.720310341571798,
+      "rmse": 21.9971036121904,
+      "r2": 0.7075671179426322
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "mae": 12.771902545710404,
+      "rmse": 21.934031042841834,
+      "r2": 0.7092417066062497
+    },
+    {
+      "model_name": "Extra Trees",
+      "mae": 12.408421196279114,
+      "rmse": 21.12325383239748,
+      "r2": 0.7303398080843376
+    },
+    {
+      "model_name": "XGBoost",
+      "mae": 12.61876595230487,
+      "rmse": 22.626104522672314,
+      "r2": 0.6906039380481549
+    }
+  ]
+}

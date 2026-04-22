@@ -1,0 +1,4 @@
+horizon_hours,n_versions,n_comparable_transitions,n_improved_transitions,n_worsened_transitions,best_real_forecast_rmse,worst_real_forecast_rmse,latest_real_forecast_rmse,overall_interpretation
+1,3,2,1,1,2.064447555758303,7.854773686692757,7.854773686692757,Mixed retraining effect
+3,1,0,0,0,10.437100061091842,10.437100061091842,10.437100061091842,Insufficient comparable retraining evidence
+6,1,0,0,0,13.190755014157963,13.190755014157963,13.190755014157963,Insufficient comparable retraining evidence

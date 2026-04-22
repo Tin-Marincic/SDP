@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test / tool cache
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
