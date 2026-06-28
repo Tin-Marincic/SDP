@@ -1,0 +1,16 @@
+horizon_hours,fold,target_column,feature_count,usable_feature_rows,train_rows,test_rows,train_start_datetime,train_end_datetime,test_start_datetime,test_end_datetime,evaluation_protocol,rolling_splits,initial_train_ratio
+1,1,target_pm25_t_plus_1h,24,20463,12277,1637,2023-05-07 23:00:00,2025-02-27 14:00:00,2025-03-01 02:00:00,2025-06-08 15:00:00,rolling_origin_expanding_window,5,0.6
+1,2,target_pm25_t_plus_1h,24,20463,13914,1637,2023-05-07 23:00:00,2025-06-08 15:00:00,2025-06-08 16:00:00,2025-09-01 03:00:00,rolling_origin_expanding_window,5,0.6
+1,3,target_pm25_t_plus_1h,24,20463,15551,1637,2023-05-07 23:00:00,2025-09-01 03:00:00,2025-09-01 04:00:00,2025-11-28 14:00:00,rolling_origin_expanding_window,5,0.6
+1,4,target_pm25_t_plus_1h,24,20463,17188,1637,2023-05-07 23:00:00,2025-11-28 14:00:00,2025-11-28 15:00:00,2026-02-14 19:00:00,rolling_origin_expanding_window,5,0.6
+1,5,target_pm25_t_plus_1h,24,20463,18825,1638,2023-05-07 23:00:00,2026-02-14 19:00:00,2026-02-14 20:00:00,2026-05-27 17:00:00,rolling_origin_expanding_window,5,0.6
+3,1,target_pm25_t_plus_3h,24,20387,12232,1631,2023-05-07 23:00:00,2025-03-01 07:00:00,2025-03-01 08:00:00,2025-06-08 19:00:00,rolling_origin_expanding_window,5,0.6
+3,2,target_pm25_t_plus_3h,24,20387,13863,1631,2023-05-07 23:00:00,2025-06-08 19:00:00,2025-06-08 20:00:00,2025-09-01 03:00:00,rolling_origin_expanding_window,5,0.6
+3,3,target_pm25_t_plus_3h,24,20387,15494,1631,2023-05-07 23:00:00,2025-09-01 03:00:00,2025-09-01 04:00:00,2025-11-28 12:00:00,rolling_origin_expanding_window,5,0.6
+3,4,target_pm25_t_plus_3h,24,20387,17125,1631,2023-05-07 23:00:00,2025-11-28 12:00:00,2025-11-28 13:00:00,2026-02-14 11:00:00,rolling_origin_expanding_window,5,0.6
+3,5,target_pm25_t_plus_3h,24,20387,18756,1631,2023-05-07 23:00:00,2026-02-14 11:00:00,2026-02-14 12:00:00,2026-05-27 15:00:00,rolling_origin_expanding_window,5,0.6
+6,1,target_pm25_t_plus_6h,24,20323,12193,1626,2023-05-07 23:00:00,2025-03-01 07:00:00,2025-03-01 08:00:00,2025-06-08 18:00:00,rolling_origin_expanding_window,5,0.6
+6,2,target_pm25_t_plus_6h,24,20323,13819,1626,2023-05-07 23:00:00,2025-06-08 18:00:00,2025-06-08 19:00:00,2025-08-31 22:00:00,rolling_origin_expanding_window,5,0.6
+6,3,target_pm25_t_plus_6h,24,20323,15445,1626,2023-05-07 23:00:00,2025-08-31 22:00:00,2025-08-31 23:00:00,2025-11-28 05:00:00,rolling_origin_expanding_window,5,0.6
+6,4,target_pm25_t_plus_6h,24,20323,17071,1626,2023-05-07 23:00:00,2025-11-28 05:00:00,2025-11-28 06:00:00,2026-02-14 00:00:00,rolling_origin_expanding_window,5,0.6
+6,5,target_pm25_t_plus_6h,24,20323,18697,1626,2023-05-07 23:00:00,2026-02-14 00:00:00,2026-02-14 01:00:00,2026-05-27 12:00:00,rolling_origin_expanding_window,5,0.6

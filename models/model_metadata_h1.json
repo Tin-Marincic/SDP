@@ -1,0 +1,167 @@
+{
+  "saved_at_utc": "2026-06-28T22:04:37.086361+00:00",
+  "model_name": "Gradient Boosting",
+  "model_slug": "gradient_boosting",
+  "horizon_hours": 1,
+  "active_model_path": "models/current_model_h1.pkl",
+  "active_metadata_path": "models/model_metadata_h1.json",
+  "metrics": {
+    "mae": 4.722910169683812,
+    "rmse": 7.349812553202774,
+    "r2": 0.7614235733904707
+  },
+  "metric_interpretation": "Metrics are model-selection metrics from expanding-window rolling-origin evaluation. They are mean metrics across rolling-origin folds. The final active model is then retrained on all usable rows for deployment.",
+  "selection": {
+    "selection_method": "rolling_origin_expanding_window",
+    "rolling_origin_splits": 5,
+    "initial_train_ratio": 0.6,
+    "usable_feature_rows": 21064,
+    "selection_results_path": "data/processed/model_selection_rolling_origin_h1.csv",
+    "selection_summary_path": "data/processed/model_selection_rolling_origin_summary_h1.csv",
+    "selection_metric": "lowest RMSE, then lowest MAE, then highest R2",
+    "selected_model_name": "Gradient Boosting",
+    "selected_model_mae": 4.722910169683812,
+    "selected_model_rmse": 7.349812553202774,
+    "selected_model_r2": 0.7614235733904707,
+    "selected_model_mae_std": 2.409696037756753,
+    "selected_model_rmse_std": 4.500533237972573,
+    "selected_model_r2_std": 0.18167657544670698
+  },
+  "final_training_strategy": "After model-family selection by rolling-origin evaluation, the final active model is trained on all usable feature rows for this horizon.",
+  "is_baseline_model": false,
+  "baseline_type": null,
+  "dataset_rows": 26007,
+  "usable_feature_rows": 21064,
+  "final_training_rows": 21064,
+  "rolling_origin_total_test_rows": 8426,
+  "feature_count": 24,
+  "feature_columns": [
+    "pm25",
+    "temperature_2m",
+    "relative_humidity_2m",
+    "surface_pressure",
+    "cloud_cover",
+    "wind_speed_10m",
+    "precipitation",
+    "hour",
+    "day_of_week",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "pm25_lag1",
+    "pm25_lag3",
+    "pm25_lag6",
+    "pm25_lag12",
+    "pm25_lag24",
+    "pm25_roll3",
+    "pm25_roll6",
+    "pm25_roll24",
+    "wind_dir_sin",
+    "wind_dir_cos"
+  ],
+  "target": "target_pm25_t_plus_1h",
+  "task": "1-hour PM2.5 prediction",
+  "candidate_models": [
+    {
+      "model_name": "Gradient Boosting",
+      "mae": 4.722910169683812,
+      "rmse": 7.349812553202774,
+      "r2": 0.7614235733904707,
+      "mae_std": 2.409696037756753,
+      "rmse_std": 4.500533237972573,
+      "r2_std": 0.18167657544670698,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "Ridge Regression",
+      "mae": 4.786070322601716,
+      "rmse": 7.413807245666303,
+      "r2": 0.7349068803730091,
+      "mae_std": 2.225100330057004,
+      "rmse_std": 4.188755567272281,
+      "r2_std": 0.21786802964921845,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "Linear Regression",
+      "mae": 4.786100546080144,
+      "rmse": 7.413833971661444,
+      "r2": 0.7349010620311379,
+      "mae_std": 2.225080079268066,
+      "rmse_std": 4.188725386906789,
+      "r2_std": 0.21787638240281995,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "Extra Trees",
+      "mae": 4.7653046103938035,
+      "rmse": 7.4465891691309,
+      "r2": 0.7571885191387915,
+      "mae_std": 2.4347782630621806,
+      "rmse_std": 4.554845781085846,
+      "r2_std": 0.18183538309251576,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "Persistence Baseline",
+      "mae": 4.812642568754378,
+      "rmse": 7.539714280017373,
+      "r2": 0.7289547004076066,
+      "mae_std": 2.2916104724104054,
+      "rmse_std": 4.278825055788217,
+      "r2_std": 0.2203845011831171,
+      "folds": 5,
+      "is_baseline": true
+    },
+    {
+      "model_name": "Random Forest",
+      "mae": 4.829270500727508,
+      "rmse": 7.554593912028824,
+      "r2": 0.7511613534744753,
+      "mae_std": 2.4670787398769654,
+      "rmse_std": 4.594996002420586,
+      "r2_std": 0.18387081720471699,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "XGBoost",
+      "mae": 4.85482511391404,
+      "rmse": 7.7691015387030635,
+      "r2": 0.7630388315329575,
+      "mae_std": 2.7439682193587207,
+      "rmse_std": 5.299932080527061,
+      "r2_std": 0.16584175960818442,
+      "folds": 5,
+      "is_baseline": false
+    }
+  ],
+  "persistence_comparison": {
+    "persistence_model_name": "Persistence Baseline",
+    "persistence_metrics": {
+      "mae": 4.812642568754378,
+      "rmse": 7.539714280017373,
+      "r2": 0.7289547004076066
+    },
+    "best_ml_model_name": "Gradient Boosting",
+    "best_ml_metrics": {
+      "mae": 4.722910169683812,
+      "rmse": 7.349812553202774,
+      "r2": 0.7614235733904707
+    },
+    "selected_model_name": "Gradient Boosting",
+    "selected_model_beats_persistence": true,
+    "selected_model_matches_persistence": false,
+    "delta_selected_minus_persistence": {
+      "mae": -0.08973239907056652,
+      "rmse": -0.1899017268145986,
+      "r2": 0.03246887298286416
+    }
+  }
+}

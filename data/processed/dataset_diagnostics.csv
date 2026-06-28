@@ -1,0 +1,15 @@
+metric,value
+processed_rows,25248
+start_datetime,2023-05-06 23:00:00
+end_datetime,2026-05-27 18:00:00
+expected_hourly_rows_if_continuous,26804
+missing_hours_in_continuous_timeline,1556
+gaps_longer_than_1_hour,232
+largest_gap_hours,368.0
+duplicate_timestamps,0
+missing_values_total,0
+pm25_mean,34.67221166032953
+pm25_median,24.0
+pm25_min,0.0
+pm25_max,358.0
+pm25_std,39.25467696808891

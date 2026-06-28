@@ -1,0 +1,167 @@
+{
+  "saved_at_utc": "2026-06-28T22:08:13.783819+00:00",
+  "model_name": "Extra Trees",
+  "model_slug": "extra_trees",
+  "horizon_hours": 3,
+  "active_model_path": "models/current_model_h3.pkl",
+  "active_metadata_path": "models/model_metadata_h3.json",
+  "metrics": {
+    "mae": 7.072416113979656,
+    "rmse": 10.83336117574521,
+    "r2": 0.5735883477652095
+  },
+  "metric_interpretation": "Metrics are model-selection metrics from expanding-window rolling-origin evaluation. They are mean metrics across rolling-origin folds. The final active model is then retrained on all usable rows for deployment.",
+  "selection": {
+    "selection_method": "rolling_origin_expanding_window",
+    "rolling_origin_splits": 5,
+    "initial_train_ratio": 0.6,
+    "usable_feature_rows": 20985,
+    "selection_results_path": "data/processed/model_selection_rolling_origin_h3.csv",
+    "selection_summary_path": "data/processed/model_selection_rolling_origin_summary_h3.csv",
+    "selection_metric": "lowest RMSE, then lowest MAE, then highest R2",
+    "selected_model_name": "Extra Trees",
+    "selected_model_mae": 7.072416113979656,
+    "selected_model_rmse": 10.83336117574521,
+    "selected_model_r2": 0.5735883477652095,
+    "selected_model_mae_std": 4.460863568475775,
+    "selected_model_rmse_std": 7.866804472098717,
+    "selected_model_r2_std": 0.26382410638029946
+  },
+  "final_training_strategy": "After model-family selection by rolling-origin evaluation, the final active model is trained on all usable feature rows for this horizon.",
+  "is_baseline_model": false,
+  "baseline_type": null,
+  "dataset_rows": 26007,
+  "usable_feature_rows": 20985,
+  "final_training_rows": 20985,
+  "rolling_origin_total_test_rows": 8394,
+  "feature_count": 24,
+  "feature_columns": [
+    "pm25",
+    "temperature_2m",
+    "relative_humidity_2m",
+    "surface_pressure",
+    "cloud_cover",
+    "wind_speed_10m",
+    "precipitation",
+    "hour",
+    "day_of_week",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "pm25_lag1",
+    "pm25_lag3",
+    "pm25_lag6",
+    "pm25_lag12",
+    "pm25_lag24",
+    "pm25_roll3",
+    "pm25_roll6",
+    "pm25_roll24",
+    "wind_dir_sin",
+    "wind_dir_cos"
+  ],
+  "target": "target_pm25_t_plus_3h",
+  "task": "3-hour PM2.5 prediction",
+  "candidate_models": [
+    {
+      "model_name": "Extra Trees",
+      "mae": 7.072416113979656,
+      "rmse": 10.83336117574521,
+      "r2": 0.5735883477652095,
+      "mae_std": 4.460863568475775,
+      "rmse_std": 7.866804472098717,
+      "r2_std": 0.26382410638029946,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "Random Forest",
+      "mae": 7.172935643740177,
+      "rmse": 11.05446496959387,
+      "r2": 0.5549059055742107,
+      "mae_std": 4.536090093570591,
+      "rmse_std": 8.096367375627178,
+      "r2_std": 0.27677436532496447,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "mae": 7.163889540021934,
+      "rmse": 11.124848867110071,
+      "r2": 0.5672755135577764,
+      "mae_std": 4.686018885691679,
+      "rmse_std": 8.275791554525904,
+      "r2_std": 0.2558022642770727,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "Ridge Regression",
+      "mae": 7.523294504610777,
+      "rmse": 11.280365062927267,
+      "r2": 0.4494025959523982,
+      "mae_std": 4.178251970928769,
+      "rmse_std": 7.152583456004681,
+      "r2_std": 0.40636036145658794,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "Linear Regression",
+      "mae": 7.523390826264418,
+      "rmse": 11.280454666093176,
+      "r2": 0.44937152838579425,
+      "mae_std": 4.178160034384005,
+      "rmse_std": 7.152467991637013,
+      "r2_std": 0.40640398610594497,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "XGBoost",
+      "mae": 7.262957563928251,
+      "rmse": 11.509685530548962,
+      "r2": 0.5830696332042997,
+      "mae_std": 5.076570512440595,
+      "rmse_std": 9.359720051550749,
+      "r2_std": 0.21916947414536067,
+      "folds": 5,
+      "is_baseline": false
+    },
+    {
+      "model_name": "Persistence Baseline",
+      "mae": 7.730680457313573,
+      "rmse": 11.834268699956489,
+      "r2": 0.43352909299880693,
+      "mae_std": 4.605227931049475,
+      "rmse_std": 7.697156259935303,
+      "r2_std": 0.3772210852400947,
+      "folds": 5,
+      "is_baseline": true
+    }
+  ],
+  "persistence_comparison": {
+    "persistence_model_name": "Persistence Baseline",
+    "persistence_metrics": {
+      "mae": 7.730680457313573,
+      "rmse": 11.834268699956489,
+      "r2": 0.43352909299880693
+    },
+    "best_ml_model_name": "Extra Trees",
+    "best_ml_metrics": {
+      "mae": 7.072416113979656,
+      "rmse": 10.83336117574521,
+      "r2": 0.5735883477652095
+    },
+    "selected_model_name": "Extra Trees",
+    "selected_model_beats_persistence": true,
+    "selected_model_matches_persistence": false,
+    "delta_selected_minus_persistence": {
+      "mae": -0.6582643433339168,
+      "rmse": -1.0009075242112786,
+      "r2": 0.14005925476640257
+    }
+  }
+}
